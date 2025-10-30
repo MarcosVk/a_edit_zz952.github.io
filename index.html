@@ -3,58 +3,103 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>@a_edit_zz952 | Anime Edit Portfolio</title>
+  <title>@a_edit_zz952 - Anime Edit Portfolio</title>
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
     body {
-      font-family: 'Poppins', sans-serif;
-      background-color: #0d0d0d;
-      color: #fff;
-      text-align: center;
       margin: 0;
+      font-family: "Poppins", sans-serif;
+      background-color: #0b0b0b;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
     }
     header {
-      padding: 2rem 0 1rem;
+      text-align: center;
+      padding: 40px 20px 10px;
+    }
+    h1 {
       font-size: 2rem;
-      font-weight: 600;
-      background: #141414;
-      letter-spacing: 1px;
+      margin: 10px 0;
+      color: #ff3366;
     }
-    p.tagline {
-      color: #bbb;
-      margin-bottom: 2rem;
+    p {
       font-size: 1rem;
+      color: #ccc;
     }
-    .gallery {
+    .video-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 1.5rem;
-      padding: 0 2rem 2rem;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      width: 90%;
+      max-width: 1000px;
+      padding: 30px 0;
     }
-    .video-card {
-      background: #1a1a1a;
-      border-radius: 10px;
+    .video {
+      position: relative;
       overflow: hidden;
-      box-shadow: 0 0 10px rgba(0,0,0,0.4);
-      transition: transform 0.2s;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(255, 51, 102, 0.3);
+      background-color: black;
+      transition: transform 0.3s ease;
     }
-    .video-card:hover {
+    .video:hover {
       transform: scale(1.03);
     }
     iframe {
       width: 100%;
-      height: 200px;
+      aspect-ratio: 9 / 16;
       border: none;
     }
     footer {
-      background: #141414;
-      color: #999;
-      padding: 1rem;
+      text-align: center;
+      padding: 20px;
+      color: #aaa;
       font-size: 0.9rem;
     }
-    .yt-link a {
-      display: inline-block;
-      background: #ff0000;
-      color: #fff;
-      padding: 0.6rem 1.2rem;
-      border-radiu
+    a {
+      color: #ff3366;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>@a_edit_zz952</h1>
+    <p>Anime Edits 🎬 | YouTube Shorts</p>
+    <a href="https://www.youtube.com/@a_edit_zz952" target="_blank">Visit My YouTube Channel →</a>
+  </header>
+
+  <section class="video-grid">
+    <div class="video">
+      <iframe
+        src="https://www.youtube.com/embed/JZfYAsaxykE"
+        title="Anime Edit 1"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen
+      ></iframe>
+    </div>
+    <div class="video">
+      <iframe
+        src="https://www.youtube.com/embed/K9eTDnDDYa8"
+        title="Anime Edit 2"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen
+      ></iframe>
+    </div>
+    <div class="video">
+      <iframe
+        src="https://www.youtube.com/embed/MUyTi4LWKzA"
+        title="Anime Edit 3"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen
+      ></iframe>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 @a_edit_zz952 | Anime Edits Portfolio
+  </footer>
+</body>
+</html>
